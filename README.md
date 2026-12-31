@@ -2,6 +2,8 @@
 
 A classic Snake game built with vanilla JavaScript and HTML5 Canvas. Guide the snake to eat food and grow longer while avoiding obstacles and the game boundaries.
 
+![UB Snake preview](./preview.png)
+
 ## 🎮 Features
 
 - 🐍 Classic snake gameplay mechanics
